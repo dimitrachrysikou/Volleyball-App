@@ -1,0 +1,482 @@
+* {
+    box-sizing: border-box;
+}
+
+[class*="col-"] {
+    float: left;
+    padding: 20px;
+    width: 100%; 
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.row {
+    overflow: auto;
+}
+
+html {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; 
+}
+
+body {
+    padding: 0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: black;
+    color: white;
+    overflow-x: hidden;
+}
+
+header {
+    background: #f7c600;
+    color: black;
+    text-align: center;
+    padding: 0.5px;
+    font-weight: bold;
+}
+
+nav {
+    text-align: center;
+    background: black;
+    padding: 10px 0;
+}
+
+nav a {
+    color: #f7c600;
+    padding: 12px 14px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+nav a:hover {
+    background: #f7c600;
+    color: black;
+    border-radius: 4px;
+}
+
+/************************** INDEX *****************************/
+.container {
+    width: 95%;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 8px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(247, 198, 0, 0.2);
+    color: white;
+}
+
+.team-header {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    justify-items: center;
+    margin-bottom: 20px;
+}
+
+.team-photo {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.image-row {
+    text-align: center;
+    font-size: 0;
+}
+
+.image-row img {
+    display: block;
+    width: 100%;       
+    margin: 15px auto; 
+    height: 230px;      
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(247, 198, 0, 0.3);
+}
+
+footer {
+    margin-top: 350px;
+    background: #000;
+    color: #f7c600;
+    text-align: center;
+    padding: 8px;
+    border-top: 2px solid #f7c600;
+    font-size: 16px;
+}
+
+/*********************** CLUBS ****************************/
+.top-section {
+    width: 100%;
+    font-size: 0;
+}
+
+.left-side {
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+    font-size: 16px;
+}
+
+.main-logo {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+    margin: 0;
+}
+
+.right-side {
+    display: inline-block;
+    width: 50%;
+    vertical-align: top;
+    text-align: right;
+    font-size: 16px;
+}
+
+.team-side {
+    width: 110%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.section-title {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+video {
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.card table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.card table th {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    background: #f7c600;
+    color: black;
+}
+
+.card table td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/************************** MATCHES *************************/
+.matches {
+    text-align: center;
+}
+
+.round {
+    color: black;
+    background: #f7c600;
+    padding: 8px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.match {
+    background: #2b2b2b;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.match-info {
+    font-size: 12px;
+    color: #ccc;
+}
+
+.teams {
+    width: 100%;
+    text-align: center; 
+    font-size: 0;       
+    margin: 15px 0;
+}
+
+.standings .team {
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.team {
+    display: inline-block;
+    width: 40%;
+    font-size: 12px;
+    align-items: center;
+    gap: 8px;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.score {
+    display: inline-block;
+    width: 20%;
+    vertical-align: middle;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    font-size: 18px;
+}
+
+.team:first-child {
+    text-align: left;
+}
+
+.team:last-child {
+   text-align: right;
+}
+
+.team img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin: 0 8px;
+}
+
+.match .sets {
+    display: block; 
+    text-align: center;
+    font-size: 14px;
+    color: #f7c600;
+    margin-top: 5px;
+    width: 100%;
+}
+
+.actions {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.submit2 {
+    background: #f7c600;
+    color: black;
+    padding: 8px 12px;
+    font-weight: bold;
+    display: inline-block;
+    width: auto;
+    cursor: pointer;
+}
+
+/**************************** TABLE **************************/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto; 
+    margin-top: 20px;
+    border: 1px solid #333;
+    border-radius: 5px;
+}
+
+.standings {
+    width: 100%; 
+    border-collapse: collapse;
+    margin: 0; 
+    font-size: 15px;
+}
+
+.standings th {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #333;
+    vertical-align: middle;
+} 
+
+.standings td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #333;
+    vertical-align: middle;
+}
+
+.standings th {
+    background-color: #ffd700;
+    color: black;
+    font-size: 14px;
+}
+
+.standings td {
+    font-size: 13px;
+}
+
+.standings th:nth-child(1) {
+    width: 1%;
+    white-space: nowrap;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.standings td:nth-child(1) {
+    width: 1%;
+    white-space: nowrap;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.standings th:nth-child(2) {
+    text-align: left;
+    padding-left: 15px;
+    font-weight: bold;
+    display: table-cell; 
+    width: auto;
+}
+
+.standings td.team {
+    text-align: left;
+    padding-left: 15px;
+    font-weight: bold;
+    display: table-cell; 
+    width: auto;         
+}
+
+.logo {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    vertical-align: middle; 
+    margin-right: 10px;
+}
+
+/*****************************  add_result ******************************/
+.sets {
+    display: grid;
+    grid-template-columns: 1fr 60px 1fr 60px;
+    gap: 10px;
+    align-items: center;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.set {
+    text-align: center;
+}
+
+.sets div {
+    font-size: 14px;
+}
+
+.files {
+    background: #111;
+    color: white;
+    border: 1px solid #333;
+    padding: 6px;
+    border-radius: 4px;
+}
+
+/************************************ add_result / add_club / login / sign-up ************************************/
+form {
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    background: #111;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+select {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    background: #111;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.submit {
+    background: #f7c600;
+    color: black;
+    padding: 8px 12px;
+    font-weight: bold;
+    display: block;
+    width: fit-content;
+    margin-left:auto;
+    cursor: pointer;
+}
+
+/********************** RESPONSIVE **********************/
+/*tablet*/
+@media screen and (min-width: 600px) {
+
+    .col-s-1 { width: 8.33%; }
+    .col-s-2 { width: 16.66%; }
+    .col-s-3 { width: 25%; }
+    .col-s-4 { width: 33.33%; }
+    .col-s-5 { width: 41.66%; }
+    .col-s-6 { width: 50%; }
+    .col-s-7 { width: 58.33%; }
+    .col-s-8 { width: 66.66%; }
+    .col-s-9 { width: 75%; }
+    .col-s-10 { width: 83.33%; }
+    .col-s-11 { width: 91.66%; }
+    .col-s-12 { width: 100%; }
+
+    .image-row img {
+        display: inline-block;
+        width: 48%;
+        margin: 1%;
+        vertical-align: top;
+    }
+}
+
+
+/*desktop*/
+@media screen and (min-width: 768px) {
+
+    .col-1 { width: 8.33%; }
+    .col-2 { width: 16.66%; }
+    .col-3 { width: 25%; }
+    .col-4 { width: 33.33%; }
+    .col-5 { width: 41.66%; }
+    .col-6 { width: 50%; }
+    .col-7 { width: 58.33%; }
+    .col-8 { width: 66.66%; }
+    .col-9 { width: 75%; }
+    .col-10 { width: 83.33%; }
+    .col-11 { width: 91.66%; }
+    .col-12 { width: 100%; }
+
+    .row {
+        grid-template-columns: auto 60px auto 60px;
+    }
+}    
